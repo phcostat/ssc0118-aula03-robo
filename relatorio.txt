@@ -1,0 +1,19 @@
+Aula 03 - Robô Móvel
+Aluno: Pedro Henrique Costa Teixeira
+
+Objetivo do projeto: Elaborar um circuito lógico para o sistema de controle de um robô móvel composto por 3 sensores (D, E, F), Direita, Esquerda e Frente, com 3 comandos (CD, CE, CF), Direita, Esquerda, Frente.
+
+Lógica utilizada: De acordo com as especificações do projeto, montei a tabela verdade com os 8 possíveis casos de uso dos sensores D, E e F. Seguindo os requisitos, sempre que NÃO houver obstáculo à frente do robô, o comando deverá ser para Frente, independente dos lados D e E. Caso haja um obstáculo à frente (ou seja, o sensor F seja positivo), o robô deverá acionar o controle para direita CD, assim como nos casos de houver obstáculo em E e F, ou se houver obstáculo em D, E e F. Por fim, o robô só acionará o controle para esquerda CE, caso haja obstáculos na Frente, na Direita e a Esquerda estiver livre. Dessa forma, utilizando 6 operadores lógicos, montei um circuito que atendesse os requisitos do projeto.
+
+Placa utilizada: Placa Pequena (DE0-CV)
+Cyclone V: 5CEBA4F23C7
+
+Inputs:
+	F - PIN_U13 / SW0
+	E - PIN_V13 / SW1
+	D - PIN_T13 / SW2
+
+Outputs:
+	CF - PIN_AA2
+	CE - PIN_AA1
+	CD - PIN_W2
